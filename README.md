@@ -1,72 +1,137 @@
-<h1>Hi, I'm Sandew Rashmika 👋</h1>
+<!-- Dynamic Typing Header Banner -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sandew+Rashmika+%F0%9F%91%8B;Data+Analytics+%26+Business+Analysis+Enthusiast;Math+%2B+Code+%2B+Business+Insights" alt="Typing SVG" />
+</div>
 
-<p>
-  I'm a third-year <strong>Physical Science undergraduate at the University of Kelaniya</strong>,
-  where I study Computer Studies and Pure Mathematics. I'm especially interested in
-  <strong>business analysis</strong> and <strong>data analytics</strong>.
+<!-- Social Links -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandewrashmika/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sandewrashmika22@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/SandewR">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
-<h2>Skills</h2>
+<hr />
 
-<h3>Data analytics</h3>
+<!-- About Me Section -->
+<h3>🧑‍💻 About Me</h3>
+
+<pre><code class="language-yaml">name: Sandew Rashmika
+education: B.Sc. in Physical Science (3rd Year) @ University of Kelaniya
+majors:
+  - Computer Studies
+  - Pure Mathematics
+focus_areas:
+  - Data Analytics &amp; Visualization
+  - Business Analysis &amp; Process Optimization
+mission: "Turning raw data and mathematical logic into actionable business decisions."</code></pre>
 
 <p>
-  <img src="https://img.shields.io/badge/SQL%20querying-155E75?style=flat-square" alt="SQL querying">
-  <img src="https://img.shields.io/badge/Data%20cleaning-155E75?style=flat-square" alt="Data cleaning">
-  <img src="https://img.shields.io/badge/Data%20visualization-155E75?style=flat-square" alt="Data visualization">
-  <img src="https://img.shields.io/badge/Dashboard%20design-155E75?style=flat-square" alt="Dashboard design">
+  I bridge the gap between <strong>analytical rigor</strong> and <strong>business strategy</strong>. With a strong foundation in Pure Mathematics and Computer Studies, I enjoy digging into messy datasets, uncovering patterns, and translating technical findings into clear stories that drive smarter decisions.
 </p>
 
-<h3>Business analysis skills I'm developing</h3>
+<hr />
 
-<p>
-  <img src="https://img.shields.io/badge/Requirements%20gathering-584687?style=flat-square" alt="Requirements gathering">
-  <img src="https://img.shields.io/badge/Process%20mapping-584687?style=flat-square" alt="Process mapping">
-  <img src="https://img.shields.io/badge/Stakeholder%20analysis-584687?style=flat-square" alt="Stakeholder analysis">
-</p>
-
-<h2>Tools I use</h2>
+<!-- Core Competencies Section -->
+<h3>🎯 Core Competencies &amp; Focus</h3>
 
 <table>
-  <thead>
-    <tr><th>Area</th><th>Tools</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Data analysis &amp; visualization</td>
-      <td>
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" width="24" height="24" align="center" alt=""> MySQL &nbsp;·&nbsp;
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="24" height="24" align="center" alt=""> Python &nbsp;·&nbsp;
-        <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" width="24" height="24" align="center" alt=""> Power BI
-      </td>
-    </tr>
-    <tr>
-      <td>Web development</td>
-      <td>
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="24" height="24" align="center" alt=""> HTML &nbsp;·&nbsp;
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="24" height="24" align="center" alt=""> CSS &nbsp;·&nbsp;
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="24" height="24" align="center" alt=""> JavaScript
-      </td>
-    </tr>
-    <tr>
-      <td>Version control &amp; collaboration</td>
-      <td>
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="24" height="24" align="center" alt=""> Git &nbsp;·&nbsp;
-        <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="24" height="24" align="center" alt=""> GitHub
-      </td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">📊 Data Analytics</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/SQL_Querying-0E7490?style=flat-square" alt="SQL Querying" />
+        <img src="https://img.shields.io/badge/Data_Cleaning-0E7490?style=flat-square" alt="Data Cleaning" />
+        <img src="https://img.shields.io/badge/Data_Visualization-0E7490?style=flat-square" alt="Data Visualization" />
+        <img src="https://img.shields.io/badge/Dashboard_Design-0E7490?style=flat-square" alt="Dashboard Design" />
+      </p>
+      <ul>
+        <li>Extracting and transforming relational data</li>
+        <li>Designing interactive, decision-ready dashboards</li>
+        <li>Exploratory data analysis (EDA) &amp; statistical reasoning</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">💼 Business Analysis (Developing)</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Requirements_Gathering-6D28D9?style=flat-square" alt="Requirements Gathering" />
+        <img src="https://img.shields.io/badge/Process_Mapping-6D28D9?style=flat-square" alt="Process Mapping" />
+        <img src="https://img.shields.io/badge/Stakeholder_Analysis-6D28D9?style=flat-square" alt="Stakeholder Analysis" />
+      </p>
+      <ul>
+        <li>Translating business needs into technical specs</li>
+        <li>Mapping workflows to spot bottlenecks</li>
+        <li>Aligning data metrics with stakeholder goals</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
-<h2>Connect with me</h2>
+<hr />
+
+<!-- Tech Stack & Tools Section -->
+<h3>🛠️ Tech Stack &amp; Tools</h3>
+
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Category</th>
+        <th align="left">Technologies &amp; Tools</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Data &amp; BI</strong></td>
+        <td>
+          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+          <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Web Development</strong></td>
+        <td>
+          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Version Control</strong></td>
+        <td>
+          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<hr />
+
+<!-- GitHub Activity & Metrics Section -->
+<h3>📈 GitHub Activity &amp; Metrics</h3>
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SandewR&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Sandew's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandewR&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<hr />
+
+<!-- Contact & Footer Section -->
+<h3>🤝 Let's Collaborate!</h3>
 
 <p>
-  <a href="https://github.com/SandewR">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="24" height="24" align="center" alt=""> @SandewR</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sandewrashmika/">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/LinkedIn.svg" width="24" height="24" align="center" alt=""> LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:sandewrashmika22@gmail.com">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Gmail-Dark.svg" width="24" height="24" align="center" alt=""> sandewrashmika22@gmail.com</a>
+  I'm always open to discussing <strong>data projects, business analysis case studies, internships, or analytical collaborations</strong>. Feel free to reach out via <a href="https://www.linkedin.com/in/sandewrashmika/">LinkedIn</a> or drop an email at <strong>sandewrashmika22@gmail.com</strong>!
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,100:6D28D9&height=100&section=footer" width="100%" alt="Footer Wave" />
+</div>
